@@ -1,14 +1,15 @@
 # Apple Books
 
-Красивая онлайн-читалка книг в стиле Apple.
+Modern online book reader in Apple style.
 
-## Технологии
-- Next.js 15 (App Router)
-- TypeScript
-- Tailwind CSS
-- Supabase (Auth + Database)
+## Features
+- Beautiful Apple-style design
+- Full book reader with page turning
+- Dark / Light / Sepia themes
+- Progress saving
+- Search and filters
 
-## Запуск
+## Getting Started
 
 ```bash
 npm install
