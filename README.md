@@ -1,14 +1,16 @@
 # Apple Books
 
-Онлайн-читалка книг в стиле Apple с авторизацией и сохранением прогресса.
+Красивая онлайн-читалка книг в стиле Apple.
 
 ## Технологии
-- Next.js 15
+- Next.js 15 (App Router)
 - TypeScript
 - Tailwind CSS
 - Supabase (Auth + Database)
 
 ## Запуск
 
-1. `npm install`
-2. `npm run dev`
+```bash
+npm install
+npm run dev
+```
